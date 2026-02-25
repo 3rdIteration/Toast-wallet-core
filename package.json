@@ -66,9 +66,9 @@
     "cordova-plugin-sqlite-2": "~1.0.4",
     "cordova-plugin-statusbar": "~2.1.2",
     "cordova-plugin-whitelist": "~1.2.1",
-    "debug": "4.1.1",
+    "debug": "4.3.1",
     "ionic-plugin-keyboard": "~2.2.1",
     "phonegap-plugin-barcodescanner": "~6.0.6",
-    "xml2js": "^0.4.22"
+    "xml2js": "^0.6.2"
   }
 }
